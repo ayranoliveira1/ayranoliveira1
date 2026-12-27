@@ -2,23 +2,23 @@
 <style>.t{font:600 16px "Segoe UI",Ubuntu,sans-serif;fill:#2F81F7}.l{font:400 12px "Segoe UI",Ubuntu,sans-serif;fill:#8B949E}</style>
 <text x="25" y="32" class="t">Linguagens mais usadas</text>
 <clipPath id="r"><rect x="25" y="47" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#r)">
-<rect x="25.00" y="47" width="162.04" height="8" fill="#3178c6"/>
-<rect x="186.54" y="47" width="90.45" height="8" fill="#b07219"/>
-<rect x="276.49" y="47" width="24.69" height="8" fill="#00ADD8"/>
-<rect x="300.69" y="47" width="10.36" height="8" fill="#e34c26"/>
-<rect x="310.55" y="47" width="7.25" height="8" fill="#f1e05a"/>
-<rect x="317.30" y="47" width="4.93" height="8" fill="#663399"/>
-<rect x="321.73" y="47" width="2.57" height="8" fill="#89e051"/>
+<rect x="25.00" y="47" width="162.15" height="8" fill="#3178c6"/>
+<rect x="186.65" y="47" width="90.37" height="8" fill="#b07219"/>
+<rect x="276.52" y="47" width="24.67" height="8" fill="#00ADD8"/>
+<rect x="300.69" y="47" width="10.35" height="8" fill="#e34c26"/>
+<rect x="310.54" y="47" width="7.25" height="8" fill="#f1e05a"/>
+<rect x="317.29" y="47" width="4.93" height="8" fill="#663399"/>
+<rect x="321.72" y="47" width="2.58" height="8" fill="#89e051"/>
 <rect x="323.80" y="47" width="1.70" height="8" fill="#178600"/>
 </g>
 <circle cx="30" cy="76" r="5" fill="#3178c6"/>
-<text x="41" y="80" class="l">TypeScript 53.85%</text>
+<text x="41" y="80" class="l">TypeScript 53.88%</text>
 <circle cx="190" cy="76" r="5" fill="#b07219"/>
-<text x="201" y="80" class="l">Java 29.98%</text>
+<text x="201" y="80" class="l">Java 29.96%</text>
 <circle cx="30" cy="100" r="5" fill="#00ADD8"/>
 <text x="41" y="104" class="l">Go 8.06%</text>
 <circle cx="190" cy="100" r="5" fill="#e34c26"/>
-<text x="201" y="104" class="l">HTML 3.29%</text>
+<text x="201" y="104" class="l">HTML 3.28%</text>
 <circle cx="30" cy="124" r="5" fill="#f1e05a"/>
 <text x="41" y="128" class="l">JavaScript 2.25%</text>
 <circle cx="190" cy="124" r="5" fill="#663399"/>
